@@ -58,3 +58,4 @@
 
 9. **Publish GitHub Release**
    - Create and publish the corresponding **GitHub release** using the final version and artifacts.
+   - https://github.com/Azure/azure-functions-nodejs-extensions/releases/new
