@@ -23,6 +23,8 @@
    - Confirm that extension packages are generated with the **preview tag**.
    - Example artifact view:  
      https://dev.azure.com/azfunc/internal/_build/results?buildId=258656&view=artifacts&pathAsName=false&type=publishedArtifacts
+<img width="1902" height="1282" alt="image" src="https://github.com/user-attachments/assets/12783f03-ce54-425c-9009-4273b1bbe291" />
+
 
 5. **Run Final Pipeline (Non-Prerelease Build)**
    - Execute the pipeline again with **IsPrerelease unchecked**.
@@ -51,6 +53,8 @@
      ```
      azure-functions/azure-functions-nodejs-extensions-servicebus/0.2.0-preview
      ```
+<img width="3808" height="2013" alt="image" src="https://github.com/user-attachments/assets/d20b9dcb-dd59-438b-bfb1-53c534708f82" />
+
 
 9. **Publish GitHub Release**
    - Create and publish the corresponding **GitHub release** using the final version and artifacts.
